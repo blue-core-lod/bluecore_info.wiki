@@ -1,5 +1,3 @@
-## User and Technical Documentation for the Blue Core Project.
-
 
 **This page provides a centralized index of key resources, links, and documentation**
 **related to the Blue Core and BCL-UP projects. It includes descriptions of deployed**
