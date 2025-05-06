@@ -61,11 +61,11 @@
 
 **In process of being replaced by BCL-UP**
 
-* [LD4P QA Server](https://github.com/LD4P/qa_server) — ***==Being Replaced by BCL-UP==***
-* [LD4P QA Server Container](https://github.com/LD4P/qa_server_container) — ***==Being Replaced by BCL-UP==***
-* [CUL-IT QA Server](https://github.com/cul-it/qa_server) — ***==Being Replaced by BCL-UP==***
-* [CUL-IT QA Server AWS Deploy](https://github.com/cul-it/qa_server_aws_deploy) — ***==Being Replaced by BCL-UP==***
-* [CUL-IT QA Server AWS Deploy (Wiki)](https://github.com/cul-it/qa_server_aws_deploy/wiki) — ***==Being Replaced by BCL-UP==***
+* [LD4P QA Server](https://github.com/LD4P/qa_server) — **Being Replaced by BCL-UP**
+* [LD4P QA Server Container](https://github.com/LD4P/qa_server_container) — **Being Replaced by BCL-UP**
+* [CUL-IT QA Server](https://github.com/cul-it/qa_server) — **Being Replaced by BCL-UP**
+* [CUL-IT QA Server AWS Deploy](https://github.com/cul-it/qa_server_aws_deploy) — **Being Replaced by BCL-UP**
+* [CUL-IT QA Server AWS Deploy (Wiki)](https://github.com/cul-it/qa_server_aws_deploy/wiki) — **Being Replaced by BCL-UP**
 
 
 ---
@@ -74,7 +74,6 @@
 
 * 🌀 [Blue Core Google Share Drive](https://drive.google.com/drive/folders/0AAhAJgoVw1ArUk9PVA)
 * 🌀 [Blue Core Prototype Timeline](https://docs.google.com/spreadsheets/d/1FmFiExgw83cKLV7Hk9DNc0MR5RSGfEAOim0AFxdUg6c/edit?gid=0#gid=0)
-* 🌀 [Blue Core In-person Meeting RSVP List (May 6th-7th 2025)](https://docs.google.com/spreadsheets/d/15YJz9rAfAQgiFpZd_50t6CjzJzLP6dgh3MeebkxfpAU/edit?gid=0#gid=0)
 * 🌀 [Blue Core MVP Diagram](https://docs.google.com/drawings/d/1LBNa5ZcUd8gDxayuS1pXF4Rky2iYN67hOhSe6Oq4V3U/edit)
 * 💠  [BCL-UP Sprint Notes — Confluence](https://confluence.cornell.edu/pages/viewpage.action?pageId=549982911)
 
@@ -83,9 +82,9 @@
 
 ## 🛠️ Tools, APIs & Resources
 
-* [LD4L Lookup Authority List](https://lookup.ld4l.org/authority_list) — ***==Being Replaced by BCL-UP==***
-* [LD4L Lookup INT](https://lookup-int.ld4l.org/) — ***==Being Replaced by BCL-UP==***
-* [QA Server on RubyGems](https://rubygems.org/gems/qa_server) — ***==Being Replaced by BCL-UP==***
+* [LD4L Lookup Authority List](https://lookup.ld4l.org/authority_list) — **Being Replaced by BCL-UP**
+* [LD4L Lookup INT](https://lookup-int.ld4l.org/) — **Being Replaced by BCL-UP**
+* [QA Server on RubyGems](https://rubygems.org/gems/qa_server) — **Being Replaced by BCL-UP**
 * [OCLC FAST API](https://www.oclc.org/developer/api/oclc-apis/fast-api/linked-data.en.html)
 * [FAST Search](https://fast.oclc.org/searchfast/)
 * [FastAPI (Tiangolo)](https://fastapi.tiangolo.com/#sponsors)
