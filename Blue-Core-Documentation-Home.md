@@ -1,4 +1,4 @@
-# User and Technical Documentation for the Blue Core Project.
+## User and Technical Documentation for the Blue Core Project.
 
 
 **This page provides a centralized index of key resources, links, and documentation**
@@ -7,23 +7,23 @@
 **channels. Use this as your quick-access guide for navigating the Blue Core ecosystem.**
 
 
-# 📚 Descriptions 
+## 📚 Descriptions 
 
-## 🌀 Blue Core Description
+### 🌀 Blue Core Description
 
 * [Blue Core Information Site](https://bluecore.info/)
 * [Blue Core Project Overview](https://sites.google.com/stanford.edu/blue-core-project-site/home)
 * [Blue Core Prototype Plan](https://docs.google.com/document/d/1WG4ikc5UIQPMFR7L_pmEkg6dMzDBE8Z4i2PQR50ZmU8/edit?tab=t.0#heading=h.giyd7jg5592f)
 * [Blue Core Vision](https://docs.google.com/document/d/1Qa9SSRyHq8fAdUZswnNnhxnfHPUahUuse0F9xQzodeU/edit?tab=t.0#heading=h.ia3m63d5u9kh)
 
-## 💠 BCL-UP Description
+### 💠 BCL-UP Description
 
 * [BCL-UP Information](https://github.com/cul-it/bcl-up_server/blob/dev/README.md)
 
 
 ---
 
-# 🌐 Deployed Apps
+## 🌐 Deployed Apps
 
 * 🌀 [Blue Core Development Environment](https://dev.bcld.info/)
 * 💠 [BCL-UP Public Site](https://bcl-up.library.cornell.edu/)
@@ -31,7 +31,7 @@
 
 ---
 
-# 🗂️ Project Boards
+## 🗂️ Project Boards
 
 * 🌀 [Blue Core Project Status Board](https://github.com/orgs/blue-core-lod/projects/4/views/1)
 * 💠 [BCL-UP Project Board](https://github.com/orgs/cul-it/projects/19/views/1)
@@ -39,9 +39,9 @@
 
 ---
 
-# 📦 Project Repos
+## 📦 Project Repos
 
-## 🌀 Blue Core Repos
+### 🌀 Blue Core Repos
 
 * [Blue Core LOD Organization](https://github.com/blue-core-lod)
   * [API](https://github.com/blue-core-lod/bluecore_api)
@@ -52,13 +52,13 @@
   * [Info](https://github.com/blue-core-lod/bluecore_info)
   * [Misc Blue Core Docs](https://github.com/blue-core-lod/blue-core)
 
-## 💠 BCL-UP Repos
+### 💠 BCL-UP Repos
 
 * [CUL-IT BCL-UP Server](https://github.com/cul-it/bcl-up_server)
 * [CUL-IT BCL-UP Server Container](https://github.com/cul-it/bcl-up_server_container)
 * [Samvera Questioning Authority](https://github.com/samvera/questioning_authority) (qa Gem used in BCL-UP)
 
-## ⛓️ LD4P Server Repos
+### ⛓️ LD4P Server Repos
 
 
 **In process of being replaced by BCL-UP**
@@ -72,7 +72,7 @@
 
 ---
 
-# 📄 Documentation & Notes
+## 📄 Documentation & Notes
 
 * 🌀 [Blue Core Google Share Drive](https://drive.google.com/drive/folders/0AAhAJgoVw1ArUk9PVA)
 * 🌀 [Blue Core Prototype Timeline](https://docs.google.com/spreadsheets/d/1FmFiExgw83cKLV7Hk9DNc0MR5RSGfEAOim0AFxdUg6c/edit?gid=0#gid=0)
@@ -83,7 +83,7 @@
 
 ---
 
-# 🛠️ Tools, APIs & Resources
+## 🛠️ Tools, APIs & Resources
 
 * [LD4L Lookup Authority List](https://lookup.ld4l.org/authority_list) — ***==Being Replaced by BCL-UP==***
 * [LD4L Lookup INT](https://lookup-int.ld4l.org/) — ***==Being Replaced by BCL-UP==***
@@ -96,7 +96,7 @@
 
 ---
 
-# 💬 Community & Communication
+## 💬 Community & Communication
 
 * [Blue Core Google Group](https://groups.google.com/g/blue-core-lod)
 
