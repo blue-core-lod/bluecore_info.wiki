@@ -4,7 +4,7 @@ _This wiki provides centralized documentation for the Blue Core project._
 
 ### 🏠 Blue Core Documents Home
 
-- [📚 Blue Core Documentation Home](./Blue-Core-Documentation-Home)
+- [📚 Blue Core Documentation Home](./📚-Blue-Core-Documentation-Home)
   - General documentation and important Blue Core links.
 
 
@@ -13,10 +13,10 @@ _This wiki provides centralized documentation for the Blue Core project._
 - [🧰 Blue Core Development Documentation](./🧰-Blue-Core-Development-Documentation-Home)
   - Guidelines, architecture overview, and contribution instructions.
 
-- [💻 Blue Core Local Development](./Blue-Core-Local-Development)
+- [💻 Blue Core Local Development](./💻-Blue-Core-Local-Development)
   - Step-by-step setup instructions for running Blue Core locally.
 
-- [📋 Developer Onboarding](./Developer-Onboarding)
+- [📋 Developer Onboarding](./📋-Developer-Onboarding)
   - A quickstart guide for new team members.
 
 ---
