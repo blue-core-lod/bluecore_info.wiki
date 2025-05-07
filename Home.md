@@ -10,7 +10,7 @@ _This wiki provides centralized documentation for the Blue Core project._
 
 ### 🛠️ Developer Pages
 
-- [🧰 Blue Core Development Documentation](./Blue-Core-Development-Documentation-Home)
+- [🧰 Blue Core Development Documentation](./🧰-Blue-Core-Development-Documentation-Home)
   - Guidelines, architecture overview, and contribution instructions.
 
 - [💻 Blue Core Local Development](./Blue-Core-Local-Development)
