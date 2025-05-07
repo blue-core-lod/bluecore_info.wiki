@@ -1,4 +1,5 @@
-_⚠️ This page will hold important information for developers._
+> [!NOTE] 
+_This page will hold important information for developers._
 
 ## 🗂️ Project Boards
 
