@@ -1,5 +1,3 @@
-# Welcome to the Blue Core Info Wiki
-
 This wiki provides centralized documentation for the Blue Core project.
 
 ---
