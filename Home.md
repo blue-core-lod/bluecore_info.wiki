@@ -1,8 +1,6 @@
-This wiki provides centralized documentation for the Blue Core project.
-
----
-
+# Welcome to the Blue Core Info Wiki
 ## 📘 Documentation Index
+_This wiki provides centralized documentation for the Blue Core project._
 
 ### 🏠 Blue Core Documents Home
 
