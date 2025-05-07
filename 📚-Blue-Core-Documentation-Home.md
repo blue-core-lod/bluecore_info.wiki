@@ -32,7 +32,7 @@
 * 🌀 [Blue Core Prototype Timeline](https://docs.google.com/spreadsheets/d/1FmFiExgw83cKLV7Hk9DNc0MR5RSGfEAOim0AFxdUg6c/edit?gid=0#gid=0)
 * 🌀 [Blue Core MVP Diagram](https://docs.google.com/drawings/d/1LBNa5ZcUd8gDxayuS1pXF4Rky2iYN67hOhSe6Oq4V3U/edit)
 * 💠 [BCL-UP Sprint Notes — Confluence](https://confluence.cornell.edu/pages/viewpage.action?pageId=549982911)
-* 🧰 [Development Documentation] ()
+* 🧰 [Development Documentation](./🧰-Blue-Core-Development-Documentation-Home)
 
 ## 💬 Community & Communication
 
