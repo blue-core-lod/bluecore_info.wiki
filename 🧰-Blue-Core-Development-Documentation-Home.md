@@ -49,7 +49,7 @@ _This page will hold important information for developers._
 ### Confluence Notes
 * 💠  [BCL-UP Sprint Notes](https://confluence.cornell.edu/pages/viewpage.action?pageId=549982911) — Confluence Page
 
-### Application Notes 
+### Dev Notes 
 > _This section will hold helpful notes and tips from developers._
 * [bluecore-api notes](#)
 * [bluecore-workflows notes](#)
