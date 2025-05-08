@@ -1,6 +1,10 @@
 > [!NOTE]
 > This page will contain any useful notes and tips from developers.
 
+# Blue Core Tech Stack
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e75aadbd-d389-449b-b552-8ac53bd25774" />
+
+
 # Main Blue Core Apps
 ### bluecore-api
 * [README](https://github.com/blue-core-lod/bluecore_api/blob/main/README.md)
