@@ -28,23 +28,35 @@ _This page will hold important information for developers._
 <br/>
 
 ## ✍️ Editor Repos
-###  📦 Marva GitHub Repos
+### Marva GitHub Repos
 * [Marva Frontend](https://github.com/lcnetdev/marva-frontend)
 * [Marva Backend](https://github.com/lcnetdev/marva-backend)
 * [Marva Manual Server](https://github.com/lcnetdev/marva-manual-server)
 * [Marva Quartz](https://github.com/lcnetdev/marva-quartz)
 
-###  📦 Sinopia GitHub Repos
+### Sinopia GitHub Repos
 * [Sinopia Wiki](https://github.com/LD4P/sinopia/wiki)
 * [Sinopia Editor](https://github.com/LD4P/sinopia_editor)
 
 <br/>
 
 ## 📄 Documentation & Notes
+### Google Docs
 * 🌀 [Blue Core Google Share Drive](https://drive.google.com/drive/folders/0AAhAJgoVw1ArUk9PVA)
 * 🌀 [Blue Core Prototype Timeline](https://docs.google.com/spreadsheets/d/1FmFiExgw83cKLV7Hk9DNc0MR5RSGfEAOim0AFxdUg6c/edit?gid=0#gid=0)
 * 🌀 [Blue Core MVP Diagram](https://docs.google.com/drawings/d/1LBNa5ZcUd8gDxayuS1pXF4Rky2iYN67hOhSe6Oq4V3U/edit)
-* 💠  [BCL-UP Sprint Notes — Confluence](https://confluence.cornell.edu/pages/viewpage.action?pageId=549982911)
+
+### Confluence Notes
+* 💠  [BCL-UP Sprint Notes](https://confluence.cornell.edu/pages/viewpage.action?pageId=549982911) — Confluence Page
+
+### Application Notes 
+> _This section will hold helpful notes and tips from developers._
+* [bluecore-api notes](#)
+* [bluecore-workflows notes](#)
+* [bluecore-models notes](#)
+* [terraform notes](#)
+* [bluecore-agents notes](#)
+
 
 <br/>
 
