@@ -6,6 +6,8 @@ _This page will hold important information for developers._
 * 🌀 [Blue Core Project Status Board](https://github.com/orgs/blue-core-lod/projects/4/views/1)
 * 💠 [BCL-UP Project Board](https://github.com/orgs/cul-it/projects/19/views/1)
 
+<br/>
+
 ## 📦 Project Repos
 
 ### 🌀 Blue Core Repos
@@ -23,6 +25,8 @@ _This page will hold important information for developers._
 * [CUL-IT BCL-UP Server Container](https://github.com/cul-it/bcl-up_server_container)
 * [Samvera Questioning Authority](https://github.com/samvera/questioning_authority) (qa Gem used in BCL-UP)
 
+<br/>
+
 ## ✍️ Editor Repos
 ###  📦 Marva GitHub Repos
 * [Marva Frontend](https://github.com/lcnetdev/marva-frontend)
@@ -34,11 +38,15 @@ _This page will hold important information for developers._
 * [Sinopia Wiki](https://github.com/LD4P/sinopia/wiki)
 * [Sinopia Editor](https://github.com/LD4P/sinopia_editor)
 
+<br/>
+
 ## 📄 Documentation & Notes
 * 🌀 [Blue Core Google Share Drive](https://drive.google.com/drive/folders/0AAhAJgoVw1ArUk9PVA)
 * 🌀 [Blue Core Prototype Timeline](https://docs.google.com/spreadsheets/d/1FmFiExgw83cKLV7Hk9DNc0MR5RSGfEAOim0AFxdUg6c/edit?gid=0#gid=0)
 * 🌀 [Blue Core MVP Diagram](https://docs.google.com/drawings/d/1LBNa5ZcUd8gDxayuS1pXF4Rky2iYN67hOhSe6Oq4V3U/edit)
 * 💠  [BCL-UP Sprint Notes — Confluence](https://confluence.cornell.edu/pages/viewpage.action?pageId=549982911)
+
+<br/>
 
 ## 🛠️ Tools, APIs & Resources
 * [LD4L Lookup Authority List](https://lookup.ld4l.org/authority_list) — **Being Replaced by BCL-UP**
