@@ -1,24 +1,16 @@
-# Welcome to the Blue Core Info Wiki
-> [!NOTE] 
-_This wiki provides centralized documentation for the Blue Core project._
+## Welcome to the Blue Core Info Wiki
 
-### 🏠 Blue Core Documents Home
-
-- [📚 Blue Core Documentation Home](./📚-Blue-Core-Documentation-Home)
-  - General documentation and important Blue Core links.
-
+### 🏠 Blue Core Documentation Home
+- 📚 [Blue Core Documentation](./📚-Blue-Core-Documentation-Home) - General documentation and important Blue Core links.
+  
 
 ### 🛠️ Developer Pages
+- 🧰 [Developer Documentation](./🧰-Blue-Core-Development-Documentation-Home) - Guidelines, architecture overview, and contribution instructions.
+- 💻 [Local Development Setup](./💻-Blue-Core-Local-Development-Setup)  - Step-by-step setup instructions for running Blue Core locally.
+- 📋 [Developer Onboarding](./📋-Developer-Onboarding) - A quickstart guide for new team members.
+  
+<br/>
 
-- [🧰 Blue Core Development Documentation](./🧰-Blue-Core-Development-Documentation-Home)
-  - Guidelines, architecture overview, and contribution instructions.
-
-- [💻 Blue Core Local Development Setup](./💻-Blue-Core-Local-Development-Setup)
-  - Step-by-step setup instructions for running Blue Core locally.
-
-- [📋 Developer Onboarding](./📋-Developer-Onboarding)
-  - A quickstart guide for new team members.
-
----
-
-_⚠️ If you're not sure where to begin, start with [Developer Onboarding](./Developer-Onboarding)._
+> [!NOTE] 
+_This wiki provides centralized documentation for the Blue Core project._\
+> _If you're not sure where to begin, start with [Developer Onboarding](./Developer-Onboarding)._
