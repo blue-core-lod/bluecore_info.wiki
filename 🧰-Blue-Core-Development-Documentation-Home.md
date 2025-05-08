@@ -53,11 +53,11 @@ _This page will hold important information for developers._
 
 > _This section will hold helpful notes and tips from developers._
 ### [Dev Notes](./DevNotes) 
-* [bluecore-api notes](./DevNotes)
-* [bluecore-workflows notes](./DevNotes)
-* [bluecore-models notes](./DevNotes)
-* [terraform notes](./DevNotes)
-* [bluecore-agents notes](./DevNotes)
+* [[bluecore-api|DevNotes bluecore‐api]]
+* [[bluecore-workflows|DevNotes bluecore-workflows]]
+* [[bluecore-models|DevNotes bluecore-models]]
+* [[terraform|DevNotes terraform]]
+* [[bluecore-agents|DevNotes bluecore-agents]]
 
 
 <br/>
