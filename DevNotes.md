@@ -18,7 +18,7 @@
 * [README](https://github.com/blue-core-lod/bluecore-models/blob/main/README.md)
 * [[bluecore-models|DevNotes bluecore-models]]
 
-### terraform notes
+### terraform
 * [README](https://github.com/blue-core-lod/terraform/blob/main/README.md)
 * [[terraform|DevNotes terraform]]
 
