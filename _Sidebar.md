@@ -1,7 +1,7 @@
-## 🏠 Home
+# 🏠 Home
 * [Blue Core Documentation](./📚-Blue-Core-Documentation-Home)
 
-## 🛠️ Developer Pages
+# 🛠️ Developer Pages
 * [Developer Onboarding](./📋-Developer-Onboarding) 
 * [Local Development Setup](./💻-Blue-Core-Local-Development-Setup)
 * [Developer Documentation](./🧰-Blue-Core-Development-Documentation-Home)
