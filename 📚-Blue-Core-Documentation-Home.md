@@ -1,7 +1,7 @@
 > [!NOTE] 
 _This page provides a centralized index of key resources, links, and documentation_
 _related to the Blue Core project. It includes descriptions of deployed_
-_apps, and project boards**_
+_apps, and project boards_
 _Use this as your quick-access guide for navigating the Blue Core ecosystem._
 
 
