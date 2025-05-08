@@ -10,7 +10,7 @@ To develop using the Blue Core stack, make sure you have Docker available and th
 ![Screenshot 2025-05-08 at 8 47 40 AM](https://github.com/user-attachments/assets/71a76124-fade-497f-b74c-f6bdac10f577)
 1. Retrieve the Access Token with a call to http://localhost/keycloak/realms/bluecore/protocol/openid-connect/token 
 > [!IMPORTANT]
-> _Directions below assume a Python REPL, Jupyter notebook, or in Python code with [httpx](https://www.python-httpx.org/) installed:_
+> _Directions below assume a Python REPL, [Jupyter notebook](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#jupyter-labs), or in Python code with [httpx](https://www.python-httpx.org/) installed:_
   ```python
   keycloak_request = httpx.post("http://localhost/keycloak/realms/bluecore/protocol/openid-connect/token",
     data={
