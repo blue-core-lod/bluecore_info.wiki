@@ -1,17 +1,54 @@
 > [!NOTE]
 > This page will contain any useful notes and tips from developers.
 
+# Main Blue Core Apps
 ### bluecore-api
+* [README](https://github.com/blue-core-lod/bluecore_api/blob/main/README.md)
 * [[bluecore-api|DevNotes bluecore‐api]]
 
 ### bluecore-workflows
+* [README](https://github.com/blue-core-lod/bluecore-workflows/blob/main/README.md)
 * [[bluecore-workflows|DevNotes bluecore-workflows]]
 
 ### bluecore-models
+* [README](https://github.com/blue-core-lod/bluecore-models/blob/main/README.md)
 * [[bluecore-models|DevNotes bluecore-models]]
 
 ### terraform notes
+* [README](https://github.com/blue-core-lod/terraform/blob/main/README.md)
 * [[terraform|DevNotes terraform]]
 
 ### bluecore-agents
+* [README](https://github.com/blue-core-lod/bluecore-agents/blob/main/README.md)
 * [[bluecore-agents|DevNotes bluecore-agents]]
+
+<br/>
+
+# Supporting Tools & Tech Stack
+### uv
+> A fast, modern Python package manager designed to replace pip and virtualenv.
+* [uv documentation](https://docs.astral.sh/uv/)
+* [[Setting up uv|DevNotes uv - setup]]
+* [[Using local dependencies in development|DevNotes uv - using local dependencies]]
+
+### Alembic
+> A lightweight database migration tool for usage with SQLAlchemy.
+* [Alembic Documentation](https://alembic.sqlalchemy.org/en/latest/)
+* [[Migrating DB with Alembic|DevNotes Alembic - migrating db with alembic]]
+
+### Pypi
+> The Python Package Index — the official repository for publishing and installing Python packages.
+* [Pypi Documentaion](https://docs.pypi.org/)
+* [[Publishing to Pypi|DevNotes Pypi - publishing]]
+
+### Keycloak
+> An open-source identity and access management solution for modern applications and services.
+* [Keycloak documentation](https://www.keycloak.org/documentation)
+* [[Setting up Keycloak in development|DevNotes Keycloak - setup]]
+
+### Airflow
+> A platform to programmatically author, schedule, and monitor workflows using directed acyclic graphs (DAGs).
+* [Airflow documentation](https://airflow.apache.org/docs/apache-airflow/stable/index.html)
+* [[Setting up Airflow in development|DevNotes Airflow - setup]]
+
+
