@@ -31,7 +31,8 @@ _This page will hold important information for developers._
 * [Marva Quartz](https://github.com/lcnetdev/marva-quartz)
 
 ###  📦 Sinopia GitHub Repos
-* (Add repos here)
+* [Sinopia Wiki](https://github.com/LD4P/sinopia/wiki)
+* [Sinopia Editor](https://github.com/LD4P/sinopia_editor)
 
 ## 📄 Documentation & Notes
 * 🌀 [Blue Core Google Share Drive](https://drive.google.com/drive/folders/0AAhAJgoVw1ArUk9PVA)
