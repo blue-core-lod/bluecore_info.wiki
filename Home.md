@@ -12,5 +12,7 @@
 <br/>
 
 > [!NOTE] 
-_This wiki provides centralized documentation for the Blue Core project._\
+> _This wiki provides centralized documentation for the Blue Core project._\
 > _If you're not sure where to begin, start with [Developer Onboarding](./📋-Developer-Onboarding)._
+\
+> _Wiki writing and formatting syntax can be found [here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)._
