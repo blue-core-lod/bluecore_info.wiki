@@ -13,4 +13,4 @@
 
 > [!NOTE] 
 _This wiki provides centralized documentation for the Blue Core project._\
-> _If you're not sure where to begin, start with [Developer Onboarding](./Developer-Onboarding)._
+> _If you're not sure where to begin, start with [Developer Onboarding](./📋-Developer-Onboarding)._
