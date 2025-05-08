@@ -2,16 +2,16 @@
 > This page will contain any useful notes and tips from developers.
 
 ### bluecore-api
-* [bluecore-api notes here](#)
+* [[bluecore-api|DevNotes bluecore‐api]]
 
 ### bluecore-workflows
-* [bluecore-workflows notes here](#)
+* [[bluecore-workflows|DevNotes bluecore-workflows]]
 
 ### bluecore-models
-* [bluecore-models notes here](#)
+* [[bluecore-models|DevNotes bluecore-models]]
 
 ### terraform notes
-* [terraform notes here](#)
+* [[terraform|DevNotes terraform]]
 
 ### bluecore-agents
-* [bluecore-agents notes here](#)
+* [[bluecore-agents|DevNotes bluecore-agents]]
