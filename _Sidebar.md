@@ -22,5 +22,7 @@
   * [Pypi](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#pypi)
   * [Keycloak](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#keycloak)
   * [Airflow](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#airflow)
+  * [Jupyter Labs](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#jupyter-labs)
+
 
 
