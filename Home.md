@@ -4,7 +4,7 @@
 - 📚 [Blue Core Documentation](./📚-Blue-Core-Documentation-Home) - General documentation and important Blue Core links.
   
 
-### 🛠️ Developer Pages
+### 🛠️ Developer Documentation
 - 🧰 [Developer Documentation](./🧰-Blue-Core-Development-Documentation-Home) - Guidelines, architecture overview, and contribution instructions.
 - 💻 [Local Development Setup](./💻-Blue-Core-Local-Development-Setup)  - Step-by-step setup instructions for running Blue Core locally.
 - 📋 [Developer Onboarding](./📋-Developer-Onboarding) - A quickstart guide for new team members.
