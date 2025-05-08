@@ -8,7 +8,9 @@ To develop using the Blue Core stack, make sure you have Docker available and th
 1. Follow the directions in the Terraform [README](https://github.com/blue-core-lod/terraform/?tab=readme-ov-file#setup-keycloak) to set-up Keycloak
 1. After the `bluecore_api` client is set-up, click on the `Credentials` tab and copy the `Client Secret` value.  
 ![Screenshot 2025-05-08 at 8 47 40 AM](https://github.com/user-attachments/assets/71a76124-fade-497f-b74c-f6bdac10f577)
-1. Retrieve the Access Token with a call to http://localhost/keycloak/realms/bluecore/protocol/openid-connect/token (directions below assume a Python REPL, Jupyter notebook, or in Python code with [httpx](https://www.python-httpx.org/) installed):
+1. Retrieve the Access Token with a call to http://localhost/keycloak/realms/bluecore/protocol/openid-connect/token 
+> [!IMPORTANT]
+> _Directions below assume a Python REPL, Jupyter notebook, or in Python code with [httpx](https://www.python-httpx.org/) installed:_
   ```python
   keycloak_request = httpx.post("http://localhost/keycloak/realms/bluecore/protocol/openid-connect/token",
     data={
