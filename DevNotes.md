@@ -31,28 +31,28 @@
 # Supporting Tools & Tech Stack
 ### uv
 > A fast, modern Python package manager designed to replace pip and virtualenv.
-* [uv documentation](https://docs.astral.sh/uv/)
+* [Official uv Documentation](https://docs.astral.sh/uv/)
 * [[Setting up uv|DevNotes uv - setup]]
 * [[Using local dependencies in development|DevNotes uv - using local dependencies]]
 
 ### Alembic
 > A lightweight database migration tool for usage with SQLAlchemy.
-* [Alembic Documentation](https://alembic.sqlalchemy.org/en/latest/)
+* [Official Alembic Documentation](https://alembic.sqlalchemy.org/en/latest/)
 * [[Migrating DB with Alembic|DevNotes Alembic - migrating db with alembic]]
 
 ### Pypi
 > The Python Package Index — the official repository for publishing and installing Python packages.
-* [Pypi Documentaion](https://docs.pypi.org/)
+* [Official Pypi Documentaion](https://docs.pypi.org/)
 * [[Publishing to Pypi|DevNotes Pypi - publishing]]
 
 ### Keycloak
 > An open-source identity and access management solution for modern applications and services.
-* [Keycloak documentation](https://www.keycloak.org/documentation)
+* [Official Keycloak Documentation](https://www.keycloak.org/documentation)
 * [[Setting up Keycloak in development|DevNotes Keycloak - setup]]
 
 ### Airflow
 > A platform to programmatically author, schedule, and monitor workflows using directed acyclic graphs (DAGs).
-* [Airflow documentation](https://airflow.apache.org/docs/apache-airflow/stable/index.html)
+* [Official Airflow Documentation](https://airflow.apache.org/docs/apache-airflow/stable/index.html)
 * [[Setting up Airflow in development|DevNotes Airflow - setup]]
 
 
