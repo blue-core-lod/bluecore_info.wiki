@@ -82,5 +82,5 @@
 
 ---
 
-> **[← Back to Dev Docs](../🧰-Blue-Core-Development-Documentation-Home)**  
+> **[[← Back to Dev Docs|🧰 Blue Core Development Documentation Home]]**  
 
