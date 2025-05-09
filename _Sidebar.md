@@ -9,12 +9,16 @@
 > ## Dev Notes
   * [Dev Notes Page](./DevNotes)
 
->  Main Apps
+> Main Apps
   * [[bluecore-api|DevNotes bluecore‐api]]
   * [[bluecore-workflows|DevNotes bluecore-workflows]]
   * [[bluecore-models|DevNotes bluecore-models]]
   * [[terraform|DevNotes terraform]]
   * [[bluecore-agents|DevNotes bluecore-agents]]
+
+> Frontend Editors
+  * [[Marva|DevNotes marva]]
+  * [[Sinopia|DevNotes sinopia]]
 
 > Supporting Tools & Tech Stack
   * [uv](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#uv)
