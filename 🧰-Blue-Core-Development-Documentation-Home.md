@@ -11,19 +11,18 @@ _This page will hold important information for developers._
 ## 📦 Project Repos
 
 ### 🌀 Blue Core Repos
-* [Blue Core LOD Organization](https://github.com/blue-core-lod)
-  * [API](https://github.com/blue-core-lod/bluecore_api)
-  * [Workflows](https://github.com/blue-core-lod/bluecore-workflows)
-  * [Models](https://github.com/blue-core-lod/bluecore-models)
-  * [Terraform](https://github.com/blue-core-lod/terraform)
-  * [Agents](https://github.com/blue-core-lod/bluecore-agents)
-  * [Info](https://github.com/blue-core-lod/bluecore_info)
-  * [Misc Blue Core Docs](https://github.com/blue-core-lod/blue-core)
+* [bluecore_api](https://github.com/blue-core-lod/bluecore_api) ― API for Blue Core Platform
+* [bluecore-workflows](https://github.com/blue-core-lod/bluecore-workflows) ― Blue Core Workflows using Apache Airflow
+* [bluecore-models](https://github.com/blue-core-lod/bluecore-models) ― Repository for Blue Core Database Models and Vector store.
+* [terraform](https://github.com/blue-core-lod/terraform) ― Terraform Configuration Files for Blue Core Docker Environment
+* [bluecore-agents](https://github.com/blue-core-lod/bluecore-agents) ― LLM-based Blue Core Agents
+* [bluecore-info](https://github.com/blue-core-lod/bluecore_info) ― Blue Core main website at https://bluecore.info/
+* [Misc Blue Core Docs](https://github.com/blue-core-lod/blue-core) ― Blue Core Project repo to hold docs, general issues, schemas, and related spec docs
 
 ### 💠 BCL-UP Repos
-* [CUL-IT BCL-UP Server](https://github.com/cul-it/bcl-up_server)
-* [CUL-IT BCL-UP Server Container](https://github.com/cul-it/bcl-up_server_container)
-* [Samvera Questioning Authority](https://github.com/samvera/questioning_authority) (qa Gem used in BCL-UP)
+* [CUL-IT BCL-UP Server](https://github.com/cul-it/bcl-up_server) ― QA Server Engine for BCL-UP
+* [CUL-IT BCL-UP Server Container](https://github.com/cul-it/bcl-up_server_container) ― Docker environment that runs BCL-UP Server
+* [Samvera Questioning Authority](https://github.com/samvera/questioning_authority) ― QA Gem used in BCL-UP
 
 <br/>
 
