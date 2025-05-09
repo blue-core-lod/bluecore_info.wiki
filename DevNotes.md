@@ -7,24 +7,42 @@
 
 # Main Blue Core Apps
 ### bluecore-api
+> A FastAPI-based service layer that provides secure access to Blue Core metadata. It integrates with Keycloak for authentication and routes queries to internal models, LLM agents, and database services.
 * [README](https://github.com/blue-core-lod/bluecore_api/blob/main/README.md)
-* [[bluecore-api|DevNotes bluecore‐api]]
+* [[bluecore-api notes|DevNotes bluecore‐api]]
 
 ### bluecore-workflows
+> An Apache Airflow project that orchestrates ETL processes, batch processing, and metadata transformation pipelines for Blue Core. Triggered by API requests or uploads.
 * [README](https://github.com/blue-core-lod/bluecore-workflows/blob/main/README.md)
-* [[bluecore-workflows|DevNotes bluecore-workflows]]
+* [[bluecore-workflows notes|DevNotes bluecore-workflows]]
 
 ### bluecore-models
+> A shared Python package that defines the SQLAlchemy models and Pydantic schemas used across Blue Core applications, including the API and workflow components.
 * [README](https://github.com/blue-core-lod/bluecore-models/blob/main/README.md)
-* [[bluecore-models|DevNotes bluecore-models]]
+* [[bluecore-models notes|DevNotes bluecore-models]]
 
 ### terraform
+> Infrastructure as Code (IaC) configuration for deploying Blue Core services, databases, and networking to the cloud (e.g., AWS) using Terraform modules.
 * [README](https://github.com/blue-core-lod/terraform/blob/main/README.md)
-* [[terraform|DevNotes terraform]]
+* [[terraform notes|DevNotes terraform]]
 
 ### bluecore-agents
+> A service that wraps and coordinates LLM-powered AI agents used for entity extraction, data validation, and natural language responses. Connects to the API and workflows.
 * [README](https://github.com/blue-core-lod/bluecore-agents/blob/main/README.md)
-* [[bluecore-agents|DevNotes bluecore-agents]]
+* [[bluecore-agents notes|DevNotes bluecore-agents]]
+
+<br/>
+
+# Blue Core Frontend Editors
+### Marva
+> A web-based RDF metadata editor currently tailored for LoC workflows.
+* [README](https://github.com/lcnetdev/marva-quartz/blob/main/README.md)
+* [[Marva notes|DevNotes marva]]
+
+### Sinopia
+> A collaborative, LD4P-backed linked data editing environment that allows users to create and manage RDF resources.
+* [README](https://github.com/LD4P/sinopia_editor/blob/main/README.md)
+* [[Sinopia notes|DevNotes sinopia]]
 
 <br/>
 
