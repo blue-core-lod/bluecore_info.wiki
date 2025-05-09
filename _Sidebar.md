@@ -1,5 +1,5 @@
-# 🏠 Home
-* [Blue Core Documentation](./📚-Blue-Core-Documentation-Home)
+# 📚 General Documentation
+* [Blue Core Docs](./📚-Blue-Core-Documentation-Home)
 
 # 🛠️ Developer Documentation
 * [Developer Onboarding](./📋-Developer-Onboarding) 
