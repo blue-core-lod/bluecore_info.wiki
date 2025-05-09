@@ -34,3 +34,16 @@ In the terminal type:
 uv sync
 ```
 
+
+
+
+
+
+
+
+<br/>
+
+---
+
+> **[[← Back to Dev Notes|DevNotes]]**  
+
