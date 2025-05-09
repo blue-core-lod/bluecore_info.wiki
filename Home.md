@@ -5,10 +5,10 @@
   
 
 ### 🛠️ Developer Documentation
-- 🧰 [Developer Documentation](./🧰-Blue-Core-Development-Documentation-Home) - Guidelines, architecture overview, and contribution instructions.
-- 💻 [Local Development Setup](./💻-Blue-Core-Local-Development-Setup)  - Step-by-step setup instructions for running Blue Core locally.
 - 📋 [Developer Onboarding](./📋-Developer-Onboarding) - A quickstart guide for new team members.
-  
+- 💻 [Local Development Setup](./💻-Blue-Core-Local-Development-Setup)  - Step-by-step setup instructions for running Blue Core locally.
+- 🧰 [Developer Documentation](./🧰-Blue-Core-Development-Documentation-Home) - Guidelines, architecture overview, and contribution instructions.  
+- [[📝 Dev Notes|DevNotes]] - Contains useful notes and tips from developers.
 <br/>
 
 > [!NOTE] 
