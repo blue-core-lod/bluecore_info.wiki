@@ -77,3 +77,10 @@
 > web-based interactive development environment for notebooks, code, and data.
 * [Official Jupyter Documentation](https://docs.jupyter.org/en/latest/) 
 * [Install Instructions](https://jupyter.org/install)
+
+<br/>
+
+---
+
+> **[← Back to Dev Docs](../🧰-Blue-Core-Development-Documentation-Home)**  
+
