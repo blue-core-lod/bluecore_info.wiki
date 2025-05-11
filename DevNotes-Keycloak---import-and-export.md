@@ -1,6 +1,6 @@
 # Exporting and Importing a Keycloak Realm
 
-## Exporting
+## 📤 Exporting
 To export a Keycloak realm, run the following command with your compose file:
 
 ```bash
@@ -24,7 +24,7 @@ After running the export command, the exported realm file will be available at:
 <br/>
 
 
-## Importing
+## ⬇️ Importing
 
 To import a previously exported Keycloak realm into a container:
 1. Make sure `bluecore-realm.json` exists locally.
