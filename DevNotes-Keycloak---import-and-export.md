@@ -1,4 +1,7 @@
 # Exporting and Importing a Keycloak Realm
+>[!TIP]
+> 🛠️ `Importing` and `Exporting` Realms can help save time in development by preserving consistent configuration across environments. This includes reusing the same `realm name`, `client IDs`, `roles`, `client secrets`, and `redirect URIs` — which reduces manual setup, prevents configuration drift, and ensures authentication integrations (like with Airflow or APIs) work out-of-the-box.
+
 
 ## 📤 Exporting
 To export a Keycloak realm, run the following command with your compose file:
