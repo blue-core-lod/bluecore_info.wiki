@@ -80,3 +80,10 @@ Here’s the current configuration used in `bluecore-workflows`:
       retries: 20
     restart: always
 ```
+
+
+---
+## ⚠️ Exporting Production Realm
+
+See: [[Exporting Production Realm in EC2|DevNotes Exporting Production Realm]]
+
