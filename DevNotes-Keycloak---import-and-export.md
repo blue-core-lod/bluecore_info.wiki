@@ -85,5 +85,5 @@ Here’s the current configuration used in `bluecore-workflows`:
 ---
 ## ⚠️ Exporting Production Realm
 
-See: [[Exporting Production Realm in EC2|DevNotes Exporting Production Realm]]
+See: [[Exporting Production Realm from EC2|DevNotes Exporting Production Realm]]
 
