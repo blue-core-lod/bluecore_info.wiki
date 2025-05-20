@@ -9,6 +9,9 @@
 - 💻 [Local Development Setup](./💻-Blue-Core-Local-Development-Setup)  - Step-by-step setup instructions for running Blue Core locally.
 - 🧰 [Developer Documentation](./🧰-Blue-Core-Development-Documentation-Home) - Guidelines, architecture overview, and contribution instructions.  
 - [[📝 Dev Notes|DevNotes]] - Contains useful notes and tips from developers.
+
+### Record Load History
+- [16-17 May 2025](https://gist.github.com/jermnelson/233667a616cfe9ab1eb28ffd19fd8dd8)
 <br/>
 
 > [!NOTE] 
