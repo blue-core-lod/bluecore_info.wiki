@@ -36,7 +36,7 @@ To import a previously exported Keycloak realm into a container:
 
 > [!NOTE]
 > ⚠️ The import will only run if the realm does not already exist in Keycloak.
-> This happens only once at initial startup.ycloak environment.
+> This happens only once at initial startup.
 
 **🔧 Example docker-compose.yaml (Importing)**
 ```yaml
