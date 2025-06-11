@@ -74,7 +74,7 @@
 * [Official Airflow Documentation](https://airflow.apache.org/docs/apache-airflow/stable/index.html)
 * [[Setting up Airflow in development|DevNotes Airflow - setup]]
 
-### Jupyter Labs
+### Jupyter Lab
 > web-based interactive development environment for notebooks, code, and data.
 * [Official Jupyter Documentation](https://docs.jupyter.org/en/latest/) 
 * [Install Instructions](https://jupyter.org/install)
