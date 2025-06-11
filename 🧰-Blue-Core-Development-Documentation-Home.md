@@ -57,6 +57,7 @@ _This page will hold important information for developers._
 * [[bluecore-models|DevNotes bluecore-models]]
 * [[terraform|DevNotes terraform]]
 * [[bluecore-agents|DevNotes bluecore-agents]]
+* [[jupyter-notebook|DevNotes jupyter-notebook]]
 
 
 <br/>
