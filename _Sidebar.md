@@ -15,6 +15,7 @@
   * [[bluecore-models|DevNotes bluecore-models]]
   * [[terraform|DevNotes terraform]]
   * [[bluecore-agents|DevNotes bluecore-agents]]
+  * [[jupyter-notebook|DevNotes jupyter-notebook]]
 
 > Frontend Editors
   * [[Marva|DevNotes marva]]
@@ -26,7 +27,7 @@
   * [Pypi](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#pypi)
   * [Keycloak](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#keycloak)
   * [Airflow](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#airflow)
-  * [Jupyter Labs](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#jupyter-labs)
+  * [Jupyter Lab](https://github.com/blue-core-lod/bluecore_info/wiki/DevNotes#jupyter-labs)
 
 
 
