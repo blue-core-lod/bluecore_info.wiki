@@ -49,6 +49,7 @@ from bluecore_models.models import Work, Instance
 from bluecore_models.utils.graph import init_graph, BF
 ```
 5. Initialize variables:
+```python
 DATABASE_URL = "postgresql://airflow:airflow@localhost/bluecore"
 
 engine = create_engine(DATABASE_URL)
