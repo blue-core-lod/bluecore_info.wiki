@@ -32,3 +32,44 @@ bluecore_api_home = httpx.get("http://localhost/api/",
 bluecore_api_home.json()
 {'message': 'Blue Core API'}
 ```
+
+## Using Blue Core Models Directly with Database
+1. Install [[bluecore-models|DevNotes bluecore-models]] `pip install bluecore-models` or `uv add bluecore-models`.
+2. Install **psycopg2-binary** `pip install psycopg2-binary` or `uv add psycopg2-binary`
+3. Install [SQLAlchemy](https://www.sqlalchemy.org/) `pip install SQLAlchemy` or `uv add SQLAlchemy`
+4. Install [rdflib](https://rdflib.readthedocs.io/en/stable/) `pip install rdflib` or `uv add rdflib`
+4. Import dependencies:
+```python
+import rdflib
+
+from sqlalchemy.orm import sessionmaker, Session
+from sqlalchemy import create_engine, select
+
+from bluecore_models.models import Work, Instance
+from bluecore_models.utils.graph import init_graph, BF
+```
+5. Initialize variables:
+DATABASE_URL = "postgresql://airflow:airflow@localhost/bluecore"
+
+engine = create_engine(DATABASE_URL)
+
+Session = sessionmaker(bind=engine)
+
+session = Session()
+```
+6. Examples:
+```python
+# Retrieve all Works
+works = session.query(Work).all()
+
+# Retrieve all Instances
+instances = session.query(Instance).all()
+
+# Create a New Work
+work_graph = init_graph()
+work_uri = rdflib.URIRef("http://example.com/works/12345")
+work_graph.add((work_uri, rdflib.RDF.type, BF.Work))
+new_work = Work(data=work_graph.serialize(format='json-ld'))
+session.add(new_work)
+session.commit()
+```
