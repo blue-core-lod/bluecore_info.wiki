@@ -27,10 +27,8 @@ _This page will hold important information for developers._
 <br/>
 
 ## ✍️ Editor Repos
-### Marva GitHub Repos
-* [Marva Frontend](https://github.com/lcnetdev/marva-frontend)
+### Relevant Marva GitHub Repos
 * [Marva Backend](https://github.com/lcnetdev/marva-backend)
-* [Marva Manual Server](https://github.com/lcnetdev/marva-manual-server)
 * [Marva Quartz](https://github.com/lcnetdev/marva-quartz)
 
 ### Sinopia GitHub Repos
