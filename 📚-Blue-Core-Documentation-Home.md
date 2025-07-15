@@ -31,7 +31,7 @@ _Use this as your quick-access guide for navigating the Blue Core ecosystem._
 graph LR;
     sinopia["Sinopia"] --> keycloak["Keycloak"]
     marva["Marva"] --> keycloak
-    graph_explorer["Graph Explorer"] --> keycloak
+    graph_toolbox["Graph Toolbox"] --> keycloak
     notebooks@{ shape: docs, label: "Jupyter Notebooks"} --> keycloak
 
     keycloak <--> api["Blue Core API"]
