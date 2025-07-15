@@ -26,6 +26,26 @@ _Use this as your quick-access guide for navigating the Blue Core ecosystem._
 * 🌀 [Blue Core Project Status Board](https://github.com/orgs/blue-core-lod/projects/4/views/1)
 * 💠 [BCL-UP Project Board](https://github.com/orgs/cul-it/projects/19/views/1)
 
+## 📐 Blue Core Technical Stack
+```mermaid
+graph LR;
+    sinopia["Sinopia"] --> keycloak["Keycloak"]
+    marva["Marva"] --> keycloak
+    graph_explorer["Graph Explorer"] --> keycloak
+    notebooks@{ shape: docs, label: "Jupyter Notebooks"} --> keycloak
+
+    keycloak <--> api["Blue Core API"]
+    keycloak <--> workflows["Blue Core Workflows (Airflow)"]
+    api <--> db[("Blue Core Database")]
+    api --> workflows
+    workflows <--> db
+    db <--> vector_db[("Triples Vector Datastore")]
+    api <--> vector_db
+    workflows <--> vector_db
+    api <--> ai_agents@{ shape: procs, label: "LLM AI Agents"}
+    ai_agents <--> workflows
+    ai_agents <--> vector_db
+```
 
 ## 📄 Documentation & Notes
 * 🌀 [Blue Core Google Share Drive](https://drive.google.com/drive/folders/0AAhAJgoVw1ArUk9PVA)
