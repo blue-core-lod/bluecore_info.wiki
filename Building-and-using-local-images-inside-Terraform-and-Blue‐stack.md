@@ -5,6 +5,8 @@ In order to bypass the `:latest` GitHub image releases you can modify the `compo
 
 This is useful for rapid development and testing when you want to test changes that are not currently on the latest release.
 
+⚠️ Another use-case example is when wanting to ensure `Marva` points to the local `bluecore_api`. Currently released images point to the Production API (Not local API) due to how the image is built tin GitHub.
+
 #### Modifications Required
 1. Either remove or comment out the `image` section of the app image you want to bypass. (IE: `image: ghcr.io/blue-core-lod/marva:latest`)
 2. Add the `build:` section to your app compose section.
