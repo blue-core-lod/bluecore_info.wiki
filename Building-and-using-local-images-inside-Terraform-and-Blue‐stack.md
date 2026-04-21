@@ -1,0 +1,41 @@
+Normally `Terraform` and `Blue-stack` pull the `:latest` released docker images that are available in GitHub.
+
+## Using local code and building images
+In order to bypass the `:latest` GitHub image releases you can modify the `compose-base.yaml` file to point to your code and build images from that instead.
+
+This is useful for rapid development and testing when you want to test changes that are not currently on the latest release.
+
+#### Modifications Required
+1. Either remove or comment out the `image` section of the app image you want to bypass. (IE: `image: ghcr.io/blue-core-lod/marva:latest`)
+2. Add the `build:` section to your app compose section.
+    - Add `context:` which is the location of your code repo (IE: `context: <FILE_LOCATION>`)
+    - Add `dockerfile:` which points to the `Dockerfile` name used to build the image in relation to the provided `context` location (IE: `dockerfile: Dockerfile`)
+
+example:
+
+``` yaml
+
+  marva:
+    restart: always
+    # image: ghcr.io/blue-core-lod/marva:latest
+    build:
+      context: ${LOCAL_MARVA_DIR:-/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor}
+      dockerfile: Dockerfile
+    expose:
+      - 8080
+    depends_on:
+      - bc_api
+      - marva-keycloak-middleware
+
+  marva-keycloak-middleware:
+    restart: always
+    # image: ghcr.io/blue-core-lod/marva-keycloak-middleware:latest
+    build:
+      context: ${LOCAL_MARVA_DIR:-/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor}
+      dockerfile: Dockerfile.middleware
+    expose:
+      - 9401
+    env_file:
+      - ./.env
+
+```
