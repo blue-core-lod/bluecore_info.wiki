@@ -1,13 +1,16 @@
+## Purpose and Use-Case 
 Normally `Terraform` and `Blue-stack` pull the `:latest` released docker images that are available in GitHub.
+
+Bypassing GitHub releases and using local code is useful for rapid development and testing when you want to test changes that are not currently on the latest release.
+
+⚠️ Another use-case example is when wanting to ensure `Marva` points to the local `bluecore_api`. 
+<br/> 
+(Currently released images point to the Production API (Not local API) due to how the image is built tin GitHub.)
 
 ## Using local code and building images
 In order to bypass the `:latest` GitHub image releases you can modify the `compose-base.yaml` file to point to your code and build images from that instead.
 
-This is useful for rapid development and testing when you want to test changes that are not currently on the latest release.
-
-⚠️ Another use-case example is when wanting to ensure `Marva` points to the local `bluecore_api`. Currently released images point to the Production API (Not local API) due to how the image is built tin GitHub.
-
-#### Modifications Required
+## Modifications Required
 1. Either remove or comment out the `image` section of the app image you want to bypass. (IE: `image: ghcr.io/blue-core-lod/marva:latest`)
 2. Add the `build:` section to your app compose section.
     - Add `context:` which is the location of your code repo (IE: `context: <FILE_LOCATION>`)
