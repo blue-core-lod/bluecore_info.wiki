@@ -36,6 +36,7 @@
 # Blue Core Frontend Editors
 ### Marva
 > A web-based RDF metadata editor currently tailored for LoC workflows.
+* [Marva Manual](https://bibframe.org/docs/view/documentation-marva-manual/index.md)
 * [README](https://github.com/lcnetdev/marva-quartz/blob/main/README.md)
 * [[Marva notes|DevNotes marva]]
 
