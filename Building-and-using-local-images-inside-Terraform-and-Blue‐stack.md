@@ -22,7 +22,8 @@ example:
 
   marva:
     restart: always
-    # image: ghcr.io/blue-core-lod/marva:latest
+    # image: ghcr.io/blue-core-lod/marva:latest # ⬅️ Comment out the GitHub image path
+    # ⬇️ Add the Build section pointing to your local code
     build:
       context: ${LOCAL_MARVA_DIR:-/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor}
       dockerfile: Dockerfile
@@ -34,7 +35,8 @@ example:
 
   marva-keycloak-middleware:
     restart: always
-    # image: ghcr.io/blue-core-lod/marva-keycloak-middleware:latest
+    # image: ghcr.io/blue-core-lod/marva-keycloak-middleware:latest # ⬅️ Comment out the GitHub image path
+    # ⬇️ Add the Build section pointing to your local code
     build:
       context: ${LOCAL_MARVA_DIR:-/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor}
       dockerfile: Dockerfile.middleware
