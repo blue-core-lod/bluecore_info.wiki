@@ -25,7 +25,7 @@ example:
     # image: ghcr.io/blue-core-lod/marva:latest # ⬅️ Comment out the GitHub image path
     # ⬇️ Add the Build section pointing to your local code
     build:
-      context: ${LOCAL_MARVA_DIR:-/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor}
+      context: "/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor"
       dockerfile: Dockerfile
     expose:
       - 8080
@@ -38,7 +38,7 @@ example:
     # image: ghcr.io/blue-core-lod/marva-keycloak-middleware:latest # ⬅️ Comment out the GitHub image path
     # ⬇️ Add the Build section pointing to your local code
     build:
-      context: ${LOCAL_MARVA_DIR:-/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor}
+      context: "/Users/jpd294/Code/BLUECORE_EDITORS/marva_editor"
       dockerfile: Dockerfile.middleware
     expose:
       - 9401
