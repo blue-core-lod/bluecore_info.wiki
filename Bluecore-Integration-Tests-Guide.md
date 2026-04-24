@@ -100,7 +100,6 @@ LOCAL_MARVA_DIR=/path/to/marva_editor \
 </code></pre>
 <hr>
 <h2>GitHub Actions usage</h2>
-
 <p><a href="https://github.com/blue-core-lod/terraform/actions/workflows/bluecore-integration-test.yml" target="_blank">Use the manual workflow in Actions </a>
 (<code>bluecore-integration-test.yml</code>) to run integration tests with selectable refs/images.</p>
 <p>Typical manual inputs include:</p>
@@ -113,6 +112,11 @@ LOCAL_MARVA_DIR=/path/to/marva_editor \
 <li>Optional pytest target</li>
 </ul>
 <p>This enables branch-based integration validation without editing workflow code.</p>
+
+<br/>
+<h3>GitHub Actions Workflow Test Page</h3>
+<img width="800" alt="test suite" src="https://github.com/user-attachments/assets/6ac135f0-432a-46f5-a2ea-c1e16996cbba" />
+
 <hr>
 
 <h2>Command reference</h2>
