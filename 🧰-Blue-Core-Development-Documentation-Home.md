@@ -56,6 +56,7 @@ _This page will hold important information for developers._
 * [[terraform|DevNotes terraform]]
 * [[bluecore-agents|DevNotes bluecore-agents]]
 * [[jupyter-notebook|DevNotes jupyter-notebook]]
+* [[Bluecore Integration Tests Guide]]
 
 
 <br/>
