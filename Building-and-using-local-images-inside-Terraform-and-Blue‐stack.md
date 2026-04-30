@@ -46,3 +46,9 @@ example:
       - ./.env
 
 ```
+3. If you need to use a branch for a python dependency (for example, bluecore-models is a python dependency of bluecore_api) you can modify the dependency source using:
+```
+[tool.uv.sources]
+package-name = { git = "https://github.com/blue-core-lod/<package-name>", branch = "<branch-name>" }
+```
+```
