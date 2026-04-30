@@ -51,4 +51,3 @@ example:
 [tool.uv.sources]
 package-name = { git = "https://github.com/blue-core-lod/<package-name>", branch = "<branch-name>" }
 ```
-```
