@@ -14,7 +14,7 @@ To move to a newer version you have to **re-resolve the lock**, not just sync.
 
 ```shell
 uv lock --upgrade-package bluecore-models   # re-resolve just this package in uv.lock
-uv sync                                      # install the new version into the venv
+uv sync                                     # install the new version into the venv
 ```
 
 Or in one step:
@@ -33,7 +33,7 @@ uv sync
 ### After upgrading
 - Commit the updated **`uv.lock`** so everyone resolves to the same versions.
 
-> 💡 The installed version is always whatever is in `uv.lock`, not `pyproject.toml`. A pinned/bounded constraint (`bluecore-models>=0.15.1`) documents the minimum your code requires; an unpinned one accepts anything — but the lockfile still decides what actually gets installed.
+> 💡 The installed version is always whatever is in `uv.lock`, not `pyproject.toml`. A pinned/bounded constraint (`bluecore-models>=0.15.1`) documents the minimum your code requires; an unpinned one accepts anything, but the lockfile still decides what actually gets installed.
 
 
 
