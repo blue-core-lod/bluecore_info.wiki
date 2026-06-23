@@ -2,7 +2,7 @@
 
 ### Why `uv sync` doesn't pull the newest unpinned version
 
-`uv.lock` is the source of truth for exact versions. **`uv sync` only makes your environment match the lockfile — it never re-resolves to newer releases.**
+`uv.lock` is the source of truth for exact versions. **`uv sync` only makes your environment match the lockfile,  it never re-resolves to newer releases.**
 
 Unpinning a dependency in `pyproject.toml` (e.g. `"bluecore-models"` instead of `"bluecore-models>=0.15.1"`) only changes *what versions are allowed*. It does **not** tell uv to fetch the newest one. If the version already in `uv.lock` still satisfies the (now looser) constraint, `uv sync` treats the lock as valid and leaves it untouched.
 
