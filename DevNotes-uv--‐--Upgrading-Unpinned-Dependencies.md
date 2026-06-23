@@ -35,7 +35,9 @@ uv sync
 
 > 💡 The installed version is always whatever is in `uv.lock`, not `pyproject.toml`. A pinned/bounded constraint (`bluecore-models>=0.15.1`) documents the minimum your code requires; an unpinned one accepts anything, but the lockfile still decides what actually gets installed.
 
+### Weekly Dependency Updates
 
+The Blue Core weekly dependency updates should upgrade all dependencies (including our own). 
 
 <br/>
 
