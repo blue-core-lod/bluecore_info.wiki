@@ -53,6 +53,7 @@
 * [Official uv Documentation](https://docs.astral.sh/uv/)
 * [[Setting up uv|DevNotes uv - setup]]
 * [[Using local dependencies in development|DevNotes uv - using local dependencies]]
+* [[Upgrading Unpinned Dependencies (bluecore_models, etc)|DevNotes uv - Upgrading Unpinned Dependencies]]
 
 ### Alembic
 > A lightweight database migration tool for usage with SQLAlchemy.
