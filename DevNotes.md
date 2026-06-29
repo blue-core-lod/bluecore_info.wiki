@@ -70,6 +70,7 @@
 * [Official Keycloak Documentation](https://www.keycloak.org/documentation)
 * [[Importing and Exporting Keycloak Realms|DevNotes-Keycloak---import-and-export]]
   - [[Production Realm Exports|DevNotes-Exporting-Production-Realm]]
+* [[Fixing "HTTPS required" in local development|DevNotes-Keycloak---fixing-https-required-local-blocker]]
 
 ### Airflow
 > A platform to programmatically author, schedule, and monitor workflows using directed acyclic graphs (DAGs).
