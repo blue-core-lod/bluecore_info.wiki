@@ -1,6 +1,6 @@
-# Setting Keycloak to work with HTTP
+## Setting Keycloak to work with HTTP
 
-# Run one of these CLI commands to turn SSL off in the keycloak config based on the local stack being used
+### Run one of these CLI commands to turn SSL off in the keycloak config based on the local stack being used
 
 ## With Terraform
 
