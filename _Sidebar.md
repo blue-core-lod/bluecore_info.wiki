@@ -11,10 +11,10 @@
   * [Dev Notes Page](./DevNotes)
 
 > Main Apps
+  * [[bluecore-stack|DevNotes bluecore-stack]]
   * [[bluecore-api|DevNotes bluecore‐api]]
   * [[bluecore-workflows|DevNotes bluecore-workflows]]
   * [[bluecore-models|DevNotes bluecore-models]]
-  * [[bluecore-stack|DevNotes bluecore-stack]]
   * [[bluecore-agents|DevNotes bluecore-agents]]
   * [[jupyter-notebook|DevNotes jupyter-notebook]]
 
