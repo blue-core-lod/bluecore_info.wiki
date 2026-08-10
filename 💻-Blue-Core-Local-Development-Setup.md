@@ -14,3 +14,6 @@ To develop using the Blue Core stack, make sure you have Docker available and th
 
 ## Loading Sinopia Profiles (Templates)
 1. Run `./scripts/dev/load-profiles` to load Templates for Sinopia use.
+
+## Screenshots
+<img width="1119" height="846" alt="image" src="https://github.com/user-attachments/assets/39cc61a4-3d21-4492-83a0-aa14d37794b3" />
