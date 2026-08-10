@@ -11,7 +11,7 @@ _This page will hold important information for developers._
 ## 📦 Project Repos
 
 ### 🌀 Blue Core Repos
-* [Bluecore Stack](https://github.com/blue-core-lod/bluecore-stack) ― Orchestration and Development repo for Blue Core Docker Environment
+* [bluecore-stack](https://github.com/blue-core-lod/bluecore-stack) ― Orchestration and Development repo for Blue Core Docker Environment
 * [bluecore_api](https://github.com/blue-core-lod/bluecore_api) ― API for Blue Core Platform
 * [bluecore-workflows](https://github.com/blue-core-lod/bluecore-workflows) ― Blue Core Workflows using Apache Airflow
 * [bluecore-models](https://github.com/blue-core-lod/bluecore-models) ― Repository for Blue Core Database Models and Vector store.
@@ -54,7 +54,7 @@ _This page will hold important information for developers._
 * [[bluecore-api|DevNotes bluecore‐api]]
 * [[bluecore-workflows|DevNotes bluecore-workflows]]
 * [[bluecore-models|DevNotes bluecore-models]]
-* [[terraform|DevNotes terraform]]
+* [[bluecore-stack|DevNotes bluecore-stack]]
 * [[bluecore-agents|DevNotes bluecore-agents]]
 * [[jupyter-notebook|DevNotes jupyter-notebook]]
 * [[Bluecore Integration Tests Guide]]
