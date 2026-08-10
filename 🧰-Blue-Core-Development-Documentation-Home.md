@@ -3,7 +3,7 @@ _This page will hold important information for developers._
 
 ## 🗂️ Project Boards
 
-* 🌀 [Blue Core Project Status Board](https://github.com/orgs/blue-core-lod/projects/4/views/1)
+* 🌀 [Blue Core Project MVP Status Board](https://github.com/orgs/blue-core-lod/projects/5)
 * 💠 [BCL-UP Project Board](https://github.com/orgs/cul-it/projects/19/views/1)
 
 <br/>
